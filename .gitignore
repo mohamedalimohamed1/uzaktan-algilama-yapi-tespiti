@@ -1,0 +1,50 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Generated datasets and outputs
+output/
+*.npy
+
+# Model outputs
+model_output/
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# Reports / documents
+Rapor/
+*.pdf
+

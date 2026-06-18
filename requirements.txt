@@ -1,0 +1,12 @@
+﻿numpy
+pandas
+matplotlib
+opencv-python
+rasterio
+scikit-learn
+tensorflow
+torch
+dash
+dash-bootstrap-components
+plotly
+Pillow
